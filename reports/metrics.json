@@ -1,0 +1,34 @@
+{
+  "LightGBM": {
+    "MAE": 688.07,
+    "RMSE": 3138.19,
+    "Spearman": 0.603,
+    "Normalized_Gini": 0.859,
+    "Top20pct_revenue_capture": 0.737,
+    "Repeat_purchase_AUC": 0.755
+  },
+  "BG/NBD + Gamma-Gamma": {
+    "MAE": 615.19,
+    "RMSE": 2732.52,
+    "Spearman": 0.592,
+    "Normalized_Gini": 0.846,
+    "Top20pct_revenue_capture": 0.745,
+    "Repeat_purchase_AUC": 0.763
+  },
+  "Naive (last 6 months)": {
+    "MAE": 663.84,
+    "RMSE": 3457.4,
+    "Spearman": 0.55,
+    "Normalized_Gini": 0.806,
+    "Top20pct_revenue_capture": 0.726,
+    "Repeat_purchase_AUC": 0.734
+  },
+  "_meta": {
+    "train_rows": 28846,
+    "train_snapshots": 9,
+    "test_customers": 4326,
+    "test_actual_total_revenue": 4336381.66,
+    "test_share_with_repeat_purchase": 0.574,
+    "best_iteration": 130
+  }
+}
